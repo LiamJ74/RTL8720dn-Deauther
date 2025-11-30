@@ -9,6 +9,9 @@
 #include "WiFiServer.h"
 #include "WiFiClient.h"
 
+void handleRoot(WiFiClient &client);
+void handle404(WiFiClient &client);
+
 // LEDs:
 //  Red: System usable, Web server active etc.
 //  Green: Web Server communication happening
